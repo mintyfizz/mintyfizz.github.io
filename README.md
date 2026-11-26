@@ -8,7 +8,10 @@ A focused React / Vite portfolio in English (default), French, and Dutch, with a
 npm ci
 npm run dev
 npm run build
+npm test
 ```
+
+`npm test` runs content checks with Node's built-in test runner: French and Dutch copy must match the English structure, every project and case-study text needs EN/FR/NL values, project categories must match the filters, and the linked CV files must exist in `public/`.
 
 GitHub Pages deploys on pushes to `main` through `.github/workflows/deploy.yml`.
 
