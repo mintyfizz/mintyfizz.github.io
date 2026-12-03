@@ -24,14 +24,18 @@ export const copy = {
     "theme": "Switch appearance",
     "latte": "Light",
     "espresso": "Dark",
-    "availability": "Looking for a data internship · 2027",
+    "availability": "Open to data engineering conversations",
     "location": "Mechelen, Belgium",
-    "heroTop": "Data analytics & business intelligence",
+    "heroStatement": "I build data pipelines you can trust.",
+    "pipelineLabel": "PIPELINE SKETCH",
+    "pipelineStages": ["Collect", "Validate", "Publish"],
+    "pipelineCaption": "From raw records to evidence",
+    "heroTop": "DATA ENGINEERING · PORTFOLIO",
     "heroTitle": [
       "Nathan",
       "Gatse"
     ],
-    "heroDescription": "Student at Thomas More in Mechelen. I use Python, SQL, and BI tools to build data pipelines and dashboards.",
+    "heroDescription": "I study Applied Data Intelligence at Thomas More. My projects track where data comes from, test what changes, and show what the results can support.",
     "workCta": "View projects",
     "cvCta": "Download CV",
     "disciplines": [
@@ -42,7 +46,7 @@ export const copy = {
     ],
     "workEyebrow": "01 / PROJECTS",
     "workTitle": "Selected projects",
-    "workDescription": "Data engineering, analytics, and applications. Each project includes its approach, tools, and results.",
+    "workDescription": "Real sources, visible checks, and honest limits. Explore the code and the decisions behind it.",
     "filters": [
       "All projects",
       "Data engineering",
@@ -114,10 +118,10 @@ export const copy = {
       "Contact",
       ""
     ],
-    "contactDescription": "For data analytics, business intelligence, or 2027 internship opportunities, contact me by email or LinkedIn.",
-    "internshipDetail": "Seeking an internship in 2027. A school internship agreement is available.",
+    "contactDescription": "Have a data engineering role, project, or question? Reach me by email or LinkedIn.",
+    "internshipDetail": "Based in Mechelen, Belgium.",
     "top": "Back to top",
-    "description": "Nathan Gatse — data analytics and business intelligence student at Thomas More. Projects, experience, education, and CV."
+    "description": "Nathan Gatse builds data pipelines and studies Applied Data Intelligence at Thomas More. Explore his data engineering projects, evidence, and CV."
   },
   "fr": {
     "nav": [
@@ -133,14 +137,18 @@ export const copy = {
     "theme": "Changer l’apparence",
     "latte": "Clair",
     "espresso": "Sombre",
-    "availability": "À la recherche d’un stage data · 2027",
+    "availability": "Échangeons sur l’ingénierie des données",
     "location": "Malines, Belgique",
-    "heroTop": "Analyse de données & business intelligence",
+    "heroStatement": "Je construis des pipelines de données fiables.",
+    "pipelineLabel": "SCHÉMA DU PIPELINE",
+    "pipelineStages": ["Collecter", "Valider", "Publier"],
+    "pipelineCaption": "Des données brutes aux preuves",
+    "heroTop": "INGÉNIERIE DES DONNÉES · PORTFOLIO",
     "heroTitle": [
       "Nathan",
       "Gatse"
     ],
-    "heroDescription": "Étudiant à Thomas More, à Malines. J’utilise Python, SQL et des outils BI pour créer des pipelines de données et des tableaux de bord.",
+    "heroDescription": "J’étudie l’intelligence appliquée aux données à Thomas More. Dans mes projets, je retrace les sources, je teste les transformations et j’explique ce que les résultats permettent de conclure.",
     "workCta": "Voir les projets",
     "cvCta": "Télécharger le CV",
     "disciplines": [
@@ -151,7 +159,7 @@ export const copy = {
     ],
     "workEyebrow": "01 / PROJETS",
     "workTitle": "Projets sélectionnés",
-    "workDescription": "Ingénierie des données, analyse et applications. Chaque projet présente sa démarche, ses outils et ses résultats.",
+    "workDescription": "Des sources réelles, des contrôles visibles et des limites explicites. Explorez le code et les choix de conception.",
     "filters": [
       "Tous les projets",
       "Ingénierie data",
@@ -223,10 +231,10 @@ export const copy = {
       "Contact",
       ""
     ],
-    "contactDescription": "Pour une opportunité en analyse de données, en business intelligence ou un stage en 2027, contactez-moi par e-mail ou sur LinkedIn.",
-    "internshipDetail": "À la recherche d’un stage en 2027. Convention de stage disponible.",
+    "contactDescription": "Un poste, un projet ou une question en ingénierie des données ? Contactez-moi par e-mail ou sur LinkedIn.",
+    "internshipDetail": "Basé à Malines, en Belgique.",
     "top": "Retour en haut",
-    "description": "Nathan Gatse — étudiant en analyse de données et business intelligence à Thomas More. Projets, expérience, formation et CV."
+    "description": "Nathan Gatse construit des pipelines de données et étudie à Thomas More. Découvrez ses projets d’ingénierie, leurs résultats et son CV."
   },
   "nl": {
     "nav": [
@@ -242,14 +250,18 @@ export const copy = {
     "theme": "Weergave wijzigen",
     "latte": "Licht",
     "espresso": "Donker",
-    "availability": "Op zoek naar een datastage · 2027",
+    "availability": "Open voor gesprekken over data-engineering",
     "location": "Mechelen, België",
-    "heroTop": "Data-analyse & business intelligence",
+    "heroStatement": "Ik bouw datapipelines waarop je kunt vertrouwen.",
+    "pipelineLabel": "PIPELINESCHEMA",
+    "pipelineStages": ["Verzamelen", "Valideren", "Publiceren"],
+    "pipelineCaption": "Van ruwe data naar bewijs",
+    "heroTop": "DATA-ENGINEERING · PORTFOLIO",
     "heroTitle": [
       "Nathan",
       "Gatse"
     ],
-    "heroDescription": "Student aan Thomas More in Mechelen. Ik gebruik Python, SQL en BI-tools om datapipelines en dashboards te bouwen.",
+    "heroDescription": "Ik studeer Applied Data Intelligence aan Thomas More. In mijn projecten maak ik de bronnen zichtbaar, test ik de gegevensverwerking en leg ik uit welke conclusies de resultaten toelaten.",
     "workCta": "Bekijk projecten",
     "cvCta": "Download cv",
     "disciplines": [
@@ -260,7 +272,7 @@ export const copy = {
     ],
     "workEyebrow": "01 / PROJECTEN",
     "workTitle": "Geselecteerde projecten",
-    "workDescription": "Data-engineering, analyse en applicaties. Elk project beschrijft de aanpak, tools en resultaten.",
+    "workDescription": "Echte bronnen, zichtbare controles en duidelijke beperkingen. Bekijk de code en de keuzes erachter.",
     "filters": [
       "Alle projecten",
       "Data-engineering",
@@ -332,10 +344,10 @@ export const copy = {
       "Contact",
       ""
     ],
-    "contactDescription": "Voor mogelijkheden in data-analyse, business intelligence of een stage in 2027 kunt u mij via e-mail of LinkedIn bereiken.",
-    "internshipDetail": "Op zoek naar een stage in 2027. Een stageovereenkomst via de hogeschool is beschikbaar.",
+    "contactDescription": "Een functie, project of vraag over data-engineering? Neem contact op via e-mail of LinkedIn.",
+    "internshipDetail": "Gevestigd in Mechelen, België.",
     "top": "Terug naar boven",
-    "description": "Nathan Gatse — student data-analyse en business intelligence aan Thomas More. Projecten, ervaring, opleiding en cv."
+    "description": "Nathan Gatse bouwt datapipelines en studeert aan Thomas More. Bekijk zijn data-engineeringprojecten, resultaten en cv."
   }
 };
 
@@ -535,5 +547,24 @@ export const projects = [
       "nl": "Een gepubliceerd package dat milieugegevens omzet in toegankelijke kaarten en rapporten."
     },
     "url": "https://github.com/mintyfizz/NatuurSpotter"
+  }
+];
+
+export const featured = [
+  {
+    id: 'turned-away', title: 'Turned Away', category: 'engineering', repoOnly: true,
+    url: 'https://github.com/mintyfizz/turned-away',
+    subtitle: { en: 'EU border food refusals', fr: 'Refus alimentaires aux frontières de l’UE', nl: 'Voedselweigeringen aan de EU-grens' },
+    metrics: { en: 'Public data · Scheduled refresh', fr: 'Données publiques · Actualisation planifiée', nl: 'Open data · Geplande vernieuwing' },
+    summary: { en: 'Combines EU food-safety alerts with import volumes and keeps the last good release when a refresh fails.', fr: 'Croise les alertes sanitaires européennes avec les volumes d’importation et conserve la dernière version valide si une actualisation échoue.', nl: 'Combineert Europese voedselveiligheidsmeldingen met invoervolumes en behoudt de laatste geldige versie als een update mislukt.' },
+    stack: ['Python', 'DuckDB', 'dbt', 'GitHub Actions']
+  },
+  {
+    id: 'gridtime', title: 'GridTime', category: 'engineering', repoOnly: true,
+    url: 'https://github.com/mintyfizz/gridtime',
+    subtitle: { en: 'Electricity forecasting without hindsight', fr: 'Prévision électrique sans données futures', nl: 'Elektriciteitsvoorspelling zonder voorkennis' },
+    metrics: { en: 'Point-in-time data · Publication gate', fr: 'Données historisées · Contrôle de publication', nl: 'Historische databeschikbaarheid · Publicatiecontrole' },
+    summary: { en: 'Keeps track of when data became available and checks for duplicates before publishing the validated Silver table.', fr: 'Retrace la disponibilité des données et contrôle les doublons avant de publier la table Silver validée.', nl: 'Houdt bij wanneer gegevens beschikbaar kwamen en controleert op duplicaten vóór publicatie van de gevalideerde Silver-tabel.' },
+    stack: ['Python', 'Iceberg', 'Nessie', 'Soda']
   }
 ];
