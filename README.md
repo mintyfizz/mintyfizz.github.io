@@ -11,9 +11,9 @@ npm run build
 npm test
 ```
 
-`npm test` runs content checks with Node's built-in test runner: French and Dutch copy must match the English structure, every project and case-study text needs EN/FR/NL values, project categories must match the filters, and the linked CV files must exist in `public/`.
+`npm test` runs content checks with Node's built-in test runner: French and Dutch copy must match the English structure, every project and case-study text needs EN/FR/NL values, project categories must match the filters, every case-study project must have a case study (registered in `src/cases/index.js`), case-study source links must be pinned to a commit or point to a file in `public/`, and the linked CV files must exist in `public/`.
 
-GitHub Pages deploys on pushes to `main` through `.github/workflows/deploy.yml`.
+GitHub Pages deploys on pushes to `main` through `.github/workflows/deploy.yml`, which runs `npm test` before building.
 
 ## Content
 
