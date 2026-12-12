@@ -4,15 +4,13 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { CV, copy, projects } from '../src/content.js';
-import trade from '../src/cases/trade.js';
-import readiness from '../src/cases/readiness.js';
-import nature from '../src/cases/nature.js';
-import logistics from '../src/cases/logistics.js';
+import { CV, copy, featured, projects } from '../src/content.js';
+import cases from '../src/cases/index.js';
 
 const LANGS = ['en', 'fr', 'nl'];
 const CATEGORIES = ['engineering', 'analytics', 'applications'];
-const cases = { trade, readiness, nature, logistics };
+// Public evidence links must point at a fixed commit, not a moving branch.
+const PINNED_SOURCE = /^https:\/\/github\.com\/mintyfizz\/[\w.-]+\/blob\/[0-9a-f]{40}\//;
 const publicDir = fileURLToPath(new URL('../public', import.meta.url));
 
 // Same shape check for every translation: keys, types and array lengths must match English.
@@ -85,6 +83,36 @@ test('case studies have complete EN/FR/NL text and workflow stages', () => {
     findIncompleteTranslations(study, name, problems);
   }
   assert.deepEqual(problems, []);
+});
+
+test('featured repo-only projects are complete and link to GitHub', () => {
+  const ids = [...featured, ...projects].map((p) => p.id);
+  assert.equal(new Set(ids).size, ids.length, 'featured id clashes with a project id');
+  const problems = [];
+  for (const project of featured) {
+    assert.ok(CATEGORIES.includes(project.category), `${project.id}: unknown category "${project.category}"`);
+    assert.ok(Array.isArray(project.stack) && project.stack.length > 0, `${project.id}: empty stack`);
+    assert.ok(project.repoOnly, `${project.id}: featured projects open their repository, not a case study`);
+    assert.match(project.url ?? '', /^https:\/\/github\.com\/mintyfizz\/[\w.-]+$/, `${project.id}: url`);
+    const { id, category, stack, url, title, repoOnly, ...localised } = project;
+    findIncompleteTranslations(localised, project.id, problems);
+  }
+  assert.deepEqual(problems, []);
+});
+
+test('every case-study project has a case study, and every case study a project', () => {
+  const projectIds = projects.map((p) => p.id).sort();
+  assert.deepEqual(Object.keys(cases).sort(), projectIds);
+});
+
+test('case-study sources are pinned GitHub links or files shipped in public/', () => {
+  for (const [id, study] of Object.entries(cases)) {
+    assert.ok(Array.isArray(study.sources) && study.sources.length > 0, `${id}: no sources`);
+    for (const { url } of study.sources) {
+      if (url.startsWith('/')) assert.ok(existsSync(`${publicDir}${url}`), `${id}: missing local file ${url}`);
+      else assert.match(url, PINNED_SOURCE, `${id}: source not pinned to a commit`);
+    }
+  }
 });
 
 test('linked CV files are shipped in public/', () => {
