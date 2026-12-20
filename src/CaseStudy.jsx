@@ -1,17 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import trade from './cases/trade';
-import readiness from './cases/readiness';
-import nature from './cases/nature';
-import logistics from './cases/logistics';
+import cases from './cases/index.js';
 import { CONTACT } from './content';
 import './case-study.css';
 
-const cases = {
-  'cemac-ecowas-aes-trade-observatory': trade,
-  'cemac-data-observatory': readiness,
-  'pharmaceutical-logistics-platform': logistics,
-  NatuurSpotter: nature,
-};
 const text = (value, lang) => typeof value === 'object' ? value[lang] : value;
 const backLabels = { en: 'Back to projects', fr: 'Retour aux projets', nl: 'Terug naar projecten' };
 const labels = {
