@@ -4,15 +4,11 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { CV, copy, projects } from '../src/content.js';
-import trade from '../src/cases/trade.js';
-import readiness from '../src/cases/readiness.js';
-import nature from '../src/cases/nature.js';
-import logistics from '../src/cases/logistics.js';
+import { CV, copy, featured, projects } from '../src/content.js';
+import cases from '../src/cases/index.js';
 
 const LANGS = ['en', 'fr', 'nl'];
 const CATEGORIES = ['engineering', 'analytics', 'applications'];
-const cases = { trade, readiness, nature, logistics };
 const publicDir = fileURLToPath(new URL('../public', import.meta.url));
 
 // Same shape check for every translation: keys, types and array lengths must match English.
@@ -85,6 +81,22 @@ test('case studies have complete EN/FR/NL text and workflow stages', () => {
     findIncompleteTranslations(study, name, problems);
   }
   assert.deepEqual(problems, []);
+});
+
+// Selected projects open CaseStudy via click or ?project=<id>; a missing entry would crash the dialog.
+test('every selected project has a case study, and every case study has a project', () => {
+  const projectIds = projects.map((p) => p.id).sort();
+  for (const id of projectIds) assert.ok(id in cases, `${id}: no case study in src/cases/index.js`);
+  assert.deepEqual(Object.keys(cases).sort(), projectIds, 'case study without a matching project');
+});
+
+// Featured cards have no case study, so they must link straight to their repository.
+test('featured projects are repo-only links', () => {
+  for (const project of featured) {
+    assert.equal(project.repoOnly, true, `${project.id}: featured project must be repoOnly`);
+    assert.match(project.url ?? '', /^https:\/\/github\.com\//, `${project.id}: missing GitHub url`);
+    assert.ok(!(project.id in cases), `${project.id}: featured project should not have a case study`);
+  }
 });
 
 test('linked CV files are shipped in public/', () => {
